@@ -1,0 +1,19 @@
+# IDE
+.vscode/
+.idea/
+
+# Python virtual environment
+.venv/
+
+# Operating system files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
